@@ -21,7 +21,6 @@ The notebook also runs 10,000 Monte Carlo simulations per version. They resample
 ```bash
 git clone https://github.com/hxxisq/algorithmic_trading_research_optimization_engine.git
 cd algorithmic_trading_research_optimization_engine
-cp data/*.csv .
-pip install pandas numpy matplotlib seaborn jupyter
-jupyter notebook "Algorithmic_Trading_Research_&_Optimization_Engine.ipynb"
+pip install -r requirements.txt
+jupyter notebook trading_engine.ipynb
 ```
